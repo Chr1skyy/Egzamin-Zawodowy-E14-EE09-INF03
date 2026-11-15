@@ -30,7 +30,7 @@ body {
 	height: 450px;
 	float: left;
 }
-#stopka {
+footer {
 	background: #DCDCDC;
 	text-align: center;
 	clear: both;
@@ -43,5 +43,5 @@ h5 {
 	font-size: 80%;
 }
 input {
-	color: gray
+	color: gray;
 }

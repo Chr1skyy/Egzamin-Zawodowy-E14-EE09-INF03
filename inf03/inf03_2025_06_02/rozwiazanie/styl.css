@@ -17,7 +17,7 @@ img {
     height: 610px;
 }
 
-#container {
+#kolumna {
     width: 80%;
     display: flex;
     flex-direction: column;

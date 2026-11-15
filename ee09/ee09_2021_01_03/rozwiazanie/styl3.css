@@ -9,7 +9,7 @@ body {
 	height: 100px;
 	float: left;
 }
-#baner {
+header {
 	background: #FF7F50;
 	text-align: center;
 	width: 75%;
@@ -17,7 +17,7 @@ body {
 	font-size: 130%;
 	float: left;
 }
-#glowny {
+main {
 	background: #FF7F50;
 	padding: 70px;
 	clear: both;
@@ -33,7 +33,7 @@ body {
 	text-align: right;
 	float: left;
 }
-#stopka {
+footer {
 	background: #FF7F50;
 	padding: 20px;
 	clear: both;

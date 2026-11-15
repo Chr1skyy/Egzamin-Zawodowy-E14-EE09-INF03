@@ -28,14 +28,14 @@ footer {
     background-color: #7B5E57;
     color: white;
     height: 200px;
-    width: 34%;
+    width: 33%;
 }
 
 #srodkowy {
     background-color: #7B5E57;
     color: white;
     height: 200px;
-    width: 33%;
+    width: 34%;
 }
 
 main img {
@@ -54,7 +54,7 @@ button {
     color: white;
     padding: 10px;
     margin: 5px;
-    border: 1px solid white
+    border: 1px solid white;
 }
 
 button:hover {

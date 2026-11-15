@@ -2,7 +2,7 @@ body {
 	font-family: Helvetica;
 	background: #FFE4B5;
 }
-#baner {
+header {
 	background: #4B0082;
 	color: white;
 	text-align: center;
@@ -27,13 +27,13 @@ body {
 	text-align: center;
 	float: left;
 }
-#glowny {
+main {
 	background: #4B0082;
 	color: white;
 	padding: 60px;
 	clear: both;
 }
-#stopka {
+footer {
 	background: #4B0082;
 	color: white;
 	padding: 40px;

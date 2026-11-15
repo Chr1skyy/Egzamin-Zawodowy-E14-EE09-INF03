@@ -30,7 +30,7 @@ main {
 #srodkowy {
     width: 70%;
     height: 700px;
-    overflow: auto;
+    overflow: scroll;
     display: flex;
     flex-wrap: wrap;
 }
@@ -67,15 +67,13 @@ a {
     padding: 15px;
 }
 
-.blok:hover {
-    img {
-        opacity: 0.3;
-        transition: opacity 0.5s ease;
-    }
+.blok:hover img {
+    opacity: 0.3;
+    transition: 0.5s ease;
+}
 
-    h3,
-    p,
-    a {
-        opacity: 1;
-    }
+.blok:hover h3,
+.blok:hover p,
+.blok:hover a {
+    opacity: 1;
 }

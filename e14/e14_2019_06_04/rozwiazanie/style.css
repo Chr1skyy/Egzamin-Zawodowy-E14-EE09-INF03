@@ -37,8 +37,7 @@ footer {
 	text-align: right;
 }
 
-ul,
-li {
+ul {
 	margin-left: 100px;
 	list-style-type: circle;
 }

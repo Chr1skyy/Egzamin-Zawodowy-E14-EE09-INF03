@@ -3,7 +3,7 @@
 
 <head>
 	<meta charset="UTF-8" />
-	<title>Hutrtownia</title>
+	<title>Hurtownia</title>
 	<link rel="stylesheet" href="styl1.css" />
 </head>
 
@@ -34,25 +34,25 @@
 					Wybierz kategorię sprzętu<br />
 					<input type="number" name="kategoria" />
 				</label>
-				<button type="submit" name="submit">SPRAWDŹ</button>
+				<button type="submit">SPRAWDŹ</button>
 			</form>
 		</section>
 	</header>
 	<main>
 		<h1>Podzespoły we wskazanej kategorii</h1>
 		<?php
-		$connect = mysqli_connect('localhost', 'root', '', 'sklep');
-		if (isset($_POST['submit'])) {
+		$polaczenie = mysqli_connect('localhost', 'root', '', 'sklep');
+		if (!empty($_POST['kategoria'])) {
 			$kategoria = $_POST['kategoria'];
-			if (!empty($kategoria)) {
-				$query = "SELECT nazwa, opis, cena FROM podzespoly WHERE typy_id = $kategoria;";
-				$result = mysqli_query($connect, $query);
-				while ($row = mysqli_fetch_array($result)) {
-					echo "<p>{$row['nazwa']} {$row['opis']} CENA: {$row['cena']}</p>";
-				}
+			$zapytanie = "SELECT nazwa, opis, cena FROM podzespoly WHERE typy_id = $kategoria;";
+			$wynik = mysqli_query($polaczenie, $zapytanie);
+			while ($wiersz = mysqli_fetch_array($wynik)) {
+				echo "<p>{$wiersz['nazwa']} {$wiersz['opis']} CENA: {$wiersz['cena']}</p>";
 			}
+		} else {
+			echo "<p>Wybierz poprawną kategorię sprzętu</p>";
 		}
-		mysqli_close($connect);
+		mysqli_close($polaczenie);
 		?>
 	</main>
 	<footer>

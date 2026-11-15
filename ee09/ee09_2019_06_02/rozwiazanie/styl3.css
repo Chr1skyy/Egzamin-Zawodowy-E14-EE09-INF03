@@ -20,10 +20,11 @@ body {
 	text-align: center;
 	float: left;
 }
-#glowny,
-#stopka {
+main,
+footer {
 	background: rgb(240, 234, 226);
 	padding: 120px;
+	clear: both;
 }
 table,
 td {

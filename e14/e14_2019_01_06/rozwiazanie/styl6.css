@@ -1,6 +1,9 @@
+* {
+	font-family: Tahoma;
+}
+
 body {
 	margin: 0;
-	font-family: Tahoma;
 	display: flex;
 	flex-direction: column;
 }

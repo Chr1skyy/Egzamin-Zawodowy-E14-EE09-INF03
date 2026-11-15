@@ -16,7 +16,7 @@ body {
 	font-size: 250%;
 	float: left;
 }
-#glowny {
+main {
 	background: rgb(0, 0, 128);
 	padding: 60px;
 	text-transform: uppercase;

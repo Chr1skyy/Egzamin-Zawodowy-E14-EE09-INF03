@@ -14,7 +14,7 @@ footer {
     overflow: hidden;
 }
 
-#container {
+#sekcje {
     display: flex;
 }
 
@@ -28,7 +28,7 @@ section {
 }
 
 @media (max-width: 800px) {
-    #container {
+    #sekcje {
         flex-direction: column;
     }
 

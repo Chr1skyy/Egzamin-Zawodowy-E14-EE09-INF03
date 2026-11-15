@@ -5,50 +5,49 @@
 	<meta charset="UTF-8" />
 	<title>Style w JavaScript</title>
 	<link rel="stylesheet" href="styl6.css" />
-	<script src="main.js"></script>
 </head>
 
 <body>
-	<div id="lewy">
-		<h1>Konfigurator stylów</h1>
+	<section id="lewy">
+		<h1>Konfigurator stylu</h1>
 		<p>Podaj kolor tła<br>
-			<button type="button" id="indigo" onclick="kolorBg('Indigo')">Indigo</button>
-			<button type="button" id="steelblue" onclick="kolorBg('SteelBlue')">SteelBlue</button>
-			<button type="button" id="olive" onclick="kolorBg('Olive')">Olive</button>
+			<button type="button" id="indigo" onclick="kolorTla('Indigo')">Indigo</button>
+			<button type="button" id="steelblue" onclick="kolorTla('SteelBlue')">SteelBlue</button>
+			<button type="button" id="olive" onclick="kolorTla('Olive')">Olive</button>
 		</p>
 
 		<p>Podaj kolor czcionki<br>
-			<select id="kolorC" onchange="kolorFont();">
-				<option value="White">White</button>
+			<select id="kolorCzcionki" onchange="zmienKolorCzcionki();">
+				<option value="White">White</option>
 				<option value="Tan">Tan</option>
 				<option value="Bisque">Bisque</option>
 				<option value="Plum">Plum</option>
 			</select>
 		</p>
 
-		<p>Podaj rozmiar czcionki w procentaach, np. 200%<br>
-			<input type="number" id="rozmiar" value="100" onblur="rozmiarFont()" />
+		<p>Podaj rozmiar czcionki w procentach, np. 200%<br>
+			<input type="text" id="rozmiar" value="100%" onblur="zmienRozmiar()" />
 		</p>
 
 		<p>Czy rysunek ma mieć ramkę?<br>
-			<input type="checkbox" id="ramka" onchange="ramka()" checked />
+			<input type="checkbox" id="ramka" onchange="zmienRamke()" checked />
 			<label for="ramka">Rysuj ramkę</label>
 		</p>
 
 		<p>Jaki jest typ punktora listy?<br>
-			<input type="radio" id="dysk" name="punktor" onchange="punktor('disc')" checked />
+			<input type="radio" id="dysk" name="punktor" onchange="zmienPunktor('disc')" checked />
 			<label for="dysk">dysk</label>
 			<br>
-			<input type="radio" id="kwadrat" name="punktor" onchange="punktor('square')" />
+			<input type="radio" id="kwadrat" name="punktor" onchange="zmienPunktor('square')" />
 			<label for="kwadrat">kwadrat</label>
 			<br>
-			<input type="radio" id="okrag" name="punktor" onchange="punktor('circle')" />
+			<input type="radio" id="okrag" name="punktor" onchange="zmienPunktor('circle')" />
 			<label for="okrag">okrąg</label>
 		</p>
 
-	</div>
-	<div id="prawy">
-		<img src="gibraltar.jpg" alt="Gibraltar" id="obraz" />
+	</section>
+	<section id="prawy">
+		<img src="gibraltar.jpg" alt="półwysep Gibraltar" id="obraz" />
 		<ul id="lista">
 			<li>element 1</li>
 			<li>element 2</li>
@@ -59,10 +58,11 @@
 			commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
 			nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit
 			anim id est laborum. </p>
-	</div>
-	<div id="stopka">
+	</section>
+	<footer>
 		Autor: Chr1skyy
-	</div>
+	</footer>
+	<script src="main.js"></script>
 </body>
 
 </html>

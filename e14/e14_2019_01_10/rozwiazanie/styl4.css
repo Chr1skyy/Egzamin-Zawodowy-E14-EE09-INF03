@@ -1,6 +1,9 @@
+* {
+	font-family: Helvetica;
+}
+
 body {
 	margin: 0;
-	font-family: Helvetica;
 	display: flex;
 	flex-direction: column;
 }

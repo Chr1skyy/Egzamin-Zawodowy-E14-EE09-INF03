@@ -6,10 +6,10 @@
 	<link rel="stylesheet" href="styl.css" />
 </head>
 <body>
-	<div id="baner">
+	<header>
 		<h1>Portal Społecznościowy - moje konto</h1>
-	</div>
-	<div id="glowny">
+	</header>
+	<main>
 		<h2>Moje zainteresowania</h2>
 		<ul>
 			<li>muzyka</li>
@@ -18,29 +18,31 @@
 		</ul>
 		<h2>Moi znajomi</h2>
 		<?php
-		$con = mysqli_connect('localhost', 'root', '', 'dane');
-		$kw = "SELECT imie, nazwisko, opis, zdjecie FROM osoby WHERE Hobby_id IN (1, 2 ,6);";
-		$res = mysqli_query($con, $kw);
-		while($tab = mysqli_fetch_row($res)) {
+		$polaczenie = mysqli_connect('localhost', 'root', '', 'dane');
+		$zapytanie = "SELECT imie, nazwisko, opis, zdjecie FROM osoby WHERE Hobby_id IN (1, 2, 6);";
+		$wynik = mysqli_query($polaczenie, $zapytanie);
+		while($wiersz = mysqli_fetch_array($wynik)) {
 			echo "<div class='zdjecie'>
-			<img src='img/$tab[3]' alt='przyjaciel' />
+			<img src='img/{$wiersz['zdjecie']}' alt='przyjaciel' />
 			</div>
 			<div class='opis'>
-			<h3>$tab[0] $tab[1]</h3>
-			<p>Ostani wpis: $tab[2]</p>
+			<h3>{$wiersz['imie']} {$wiersz['nazwisko']}</h3>
+			<p>Ostatni wpis: {$wiersz['opis']}</p>
 			</div>
 			<div class='linia'>
 			<hr/>
 			</div>";
 		}
-		mysqli_close($con);
+		mysqli_close($polaczenie);
 		?>
-	</div>
-	<div id="stopka1">
-		Stronę wykonał: Chr1skyy
-	</div>
-	<div id="stopka2">
-		<a href="mailto:ja@portal.pl">napisz do mnie</a>
-	</div>
+	</main>
+	<footer>
+		<section id="stopka1">
+			Stronę wykonał: Chr1skyy
+		</section>
+		<section id="stopka2">
+			<a href="mailto:ja@portal.pl">napisz do mnie</a>
+		</section>
+	</footer>
 </body>
 </html>

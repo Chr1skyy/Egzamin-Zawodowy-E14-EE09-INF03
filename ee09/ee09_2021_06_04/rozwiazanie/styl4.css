@@ -2,8 +2,8 @@ body {
 	margin: 0;
 	font-family: Helvetica;
 }
-#baner,
-#stopka {
+header,
+footer {
 	background: #AF4448;
 	color: white;
 	text-align: center;

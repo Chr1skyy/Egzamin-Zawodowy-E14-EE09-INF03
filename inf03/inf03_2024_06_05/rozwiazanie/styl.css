@@ -15,7 +15,7 @@ header {
     padding: 10px;
 }
 
-#baner {
+#ofertaDnia {
     background-color: mistyrose;
     height: 300px;
     padding: 10px;
@@ -23,7 +23,7 @@ header {
     border: 1px solid crimson;
 }
 
-#baner img {
+#ofertaDnia img {
     float: left;
     height: 100%;
 }

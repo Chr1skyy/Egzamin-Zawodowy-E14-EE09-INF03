@@ -2,14 +2,14 @@ body {
 	margin: 0;
 	font-family: Georgia;
 }
-#baner {
+header {
 	background: #005B4F;
 	color: white;
 	text-align: center;
 	font-size: 50%;
 	height: 20px;
 }
-#glowny {
+main {
 	background: #E1E2E1;
 	height: 400px;
 	padding: 20px;

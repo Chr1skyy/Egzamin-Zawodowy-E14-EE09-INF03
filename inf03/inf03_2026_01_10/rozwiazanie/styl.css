@@ -23,17 +23,14 @@ main {
 
 section {
     background-size: cover;
+    color: white;
     width: 45%;
     height: 600px;
 }
 
 h1 {
-    background-color: rgb(211, 211, 211);
-    opacity: 0.3;
-    padding-top: 20px;
-    padding-bottom: 20px;
-    padding-left: 0;
-    padding-right: 0;
+    background-color: rgba(211, 211, 211, 0.3);
+    padding: 20px 0;
     margin: 0;
     font-size: 2em;
 }

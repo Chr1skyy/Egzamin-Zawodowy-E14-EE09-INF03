@@ -25,9 +25,9 @@ main {
 	display: flex;
 }
 
-#gorny,
+#lewy,
 #srodkowy,
-#dolny {
+#prawy {
 	width: 310px;
 	padding: 10px;
 }
@@ -52,10 +52,10 @@ h3 {
 	text-align: center;
 }
 
-button[type=reset] {
+#resetuj {
 	background: #FF0000;
 }
 
-button[type=button] {
+#wyslij {
 	background: #00FF00;
 }

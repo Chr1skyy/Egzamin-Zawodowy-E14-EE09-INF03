@@ -2,13 +2,13 @@ body {
 	margin: 0;
 	font-family: Georgia;
 }
-#baner {
+header {
 	background: DodgerBlue;
 	color: white;
 	padding: 10px;
 	text-align: center;
 }
-#glowny {
+main {
 	background: LightBlue;
 	padding: 100px;
 }

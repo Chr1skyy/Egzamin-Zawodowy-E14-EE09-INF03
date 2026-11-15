@@ -2,7 +2,7 @@ body {
 	font-family: Verdana;
 	background: SeaGreen;
 }
-#baner {
+header {
 	color: white;
 	text-align: center;
 	height: 330px;
@@ -19,7 +19,7 @@ body {
 	background: white;
 	color: black;
 }
-#glowny {
+main {
 	color: white;
 }
 #lewy {

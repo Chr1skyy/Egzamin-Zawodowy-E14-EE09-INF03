@@ -14,10 +14,10 @@ body {
 	color: white;
 	height: 600px;
 	width: 70%;
-	overflow: scroll;
+	overflow: auto;
 	float: left;
 }
-#stopka {
+footer {
 	background: DimGray;
 	color: white;
 	clear: both;
@@ -36,7 +36,7 @@ img {
 	border: 1px solid white;
 }
 #indigo {
-	background: Indigo
+	background: Indigo;
 }
 #steelblue {
 	background: SteelBlue;

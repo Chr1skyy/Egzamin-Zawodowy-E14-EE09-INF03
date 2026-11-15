@@ -10,8 +10,8 @@ body {
 	height: 410px;
 	float: left;
 }
-#baner,
-#glowny {
+header,
+main {
 	background: rgb(220, 220, 220);
 	padding: 20px;
 	text-align: center;

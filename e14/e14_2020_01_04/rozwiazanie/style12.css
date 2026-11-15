@@ -13,6 +13,8 @@ nav {
 	background: SandyBrown;
 	height: 120px;
 	width: 60%;
+	display: flex;
+	align-items: center;
 }
 
 header {
@@ -44,11 +46,6 @@ footer {
 	background: #4D1900;
 	color: white;
 	text-align: right;
-}
-
-nav {
-	display: flex;
-	align-items: center;
 }
 
 nav a {

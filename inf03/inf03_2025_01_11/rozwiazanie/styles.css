@@ -33,7 +33,7 @@ header {
     background: linear-gradient(#FDFAAA, #5BBB77);
     width: 20%;
     height: 630px;
-    float: right
+    float: right;
 }
 
 footer {
@@ -59,7 +59,7 @@ tr:nth-of-type(even) {
     background-color: #FDFAAA;
 }
 
-li {
+ul {
     list-style: square;
     line-height: 1.5;
 }

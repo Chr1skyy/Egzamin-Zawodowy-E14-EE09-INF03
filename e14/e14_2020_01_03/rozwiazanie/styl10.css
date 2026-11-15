@@ -35,7 +35,7 @@ main section {
 	height: 450px;
 }
 
-#kontener section:nth-child(1) a {
+#zamow {
 	background: url("img/cukierki1.jpg");
 	padding-right: 30px;
 	padding-bottom: 120px;

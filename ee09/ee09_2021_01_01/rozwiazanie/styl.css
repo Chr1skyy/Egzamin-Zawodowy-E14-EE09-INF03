@@ -2,7 +2,7 @@ body {
 	font-family: Tahoma;
 	background: Crimson;
 }
-#baner {
+header {
 	color: white;
 	text-align: center;
 	height: 370px;
@@ -18,7 +18,7 @@ body {
 .mecz:hover {
 	border: 1px solid white;
 }
-#glowny {
+main {
 	background: WhiteSmoke;
 	height: 50px;
 }

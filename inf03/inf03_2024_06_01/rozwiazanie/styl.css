@@ -6,7 +6,8 @@ body {
     margin: 0;
 }
 
-img[src="img/motor.png"] {
+#motor {
+    display: block;
     position: absolute;
     left: 15%;
     width: 70%;

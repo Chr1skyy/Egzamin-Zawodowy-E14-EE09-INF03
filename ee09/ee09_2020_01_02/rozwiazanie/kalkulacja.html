@@ -4,37 +4,39 @@
 	<meta charset="UTF-8" />
 	<title>Nasza stacja paliw</title>
 	<link rel="stylesheet" href="styl4.css" />
-	<script src="main.js"></script>
 </head>
 <body>
-	<div id="baner">
+	<header>
 		<h2>Witamy na stacji paliw!</h2>
-	</div>
-	<div id="lewy">
+	</header>
+	<section id="lewy">
 		<a href="index.html"><img src="img/home.png" /></a>
 		<a href="kalkulacja.html"><img src="img/znak.png" /></a>
-	</div>
-	<div id="prawy">
+	</section>
+	<section id="prawy">
 		<img src="img/samochod.png" alt="grafika: samochód" />
-	</div>
-	<div id="glowny">
+	</section>
+	<main>
 		<h2>Oblicz, ile litrów musisz zatankować</h2>
 		<label>
 			dystans do przejechania w km:<br/>
 			<input type="number" id="dystans" /><br/>
 		</label>
 		<label>
-			spalanie samochodu w l/100lm:<br/>
+			spalanie samochodu w l/100km:<br/>
 			<input type="number" id="spalanie" /><br/>
 		</label>
 		<button type="button" onclick="oblicz()">OBLICZ</button>
 		<p id="wynik"></p>
-	</div>
-	<div id="stopka1">
-		<p>Stronę opracował: Chr1skyy</p>
-	</div>
-	<div id="stopka2">
-		<a href="kwerendy.txt">Tu pobierzesz zapytania</a>
-	</div>
+	</main>
+	<footer>
+		<section id="stopka1">
+			<p>Stronę opracował: Chr1skyy</p>
+		</section>
+		<section id="stopka2">
+			<a href="kwerendy.txt">Tu pobierzesz zapytania</a>
+		</section>
+	</footer>
+	<script src="main.js"></script>
 </body>
 </html>

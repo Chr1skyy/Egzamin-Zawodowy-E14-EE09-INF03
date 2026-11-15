@@ -18,7 +18,7 @@ body {
 	text-align: center;
 	float: left;
 }
-#glowny {
+main {
 	background: rgb(224, 255, 255);
 	padding: 40px;
 	clear: both;
@@ -31,7 +31,7 @@ body {
 	text-align: center;
 	float: left;
 }
-#stopka {
+footer {
 	background: rgb(224, 255, 255);
 	clear: both;
 }

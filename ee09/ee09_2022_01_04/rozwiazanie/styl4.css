@@ -2,7 +2,7 @@ body {
 	margin: 0;
 	font-family: Garamond;
 }
-#baner {
+header {
 	background: SaddleBrown;
 	color: white;
 	text-align: center;
@@ -21,7 +21,7 @@ body {
 	width: 60%;
 	float: left;
 }
-#stopka {
+footer {
 	background: SaddleBrown;
 	color: white;
 	clear: both;
@@ -36,7 +36,7 @@ input {
 	margin: 5px;
 }
 p::before {
-	content: "STATUS: "
+	content: "STATUS: ";
 }
 h1 {
 	margin: 0;

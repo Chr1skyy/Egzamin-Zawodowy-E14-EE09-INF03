@@ -18,7 +18,7 @@
 			<a href="kontakt.html">Kontakt</a>
 		</nav>
 		<main>
-			<section id="gorny"></section>
+			<section id="lewy"></section>
 			<section id="srodkowy">
 				<h3>Formularz kontaktowy</h3>
 				<form>
@@ -49,17 +49,17 @@
 						</tr>
 						<tr>
 							<td></td>
-							<td><input type="checkbox" id="check" checked />Wyślij kopię wiadomości</td>
+							<td><input type="checkbox" id="kopia" checked />Wyślij kopię wiadomości</td>
 						</tr>
 						<tr>
 							<td></td>
-							<td><button type="reset">Resetuj</button><button type="button" onclick="przeslij();">Prześlij</button></td>
+							<td><button type="reset" id="resetuj">Resetuj</button><button type="button" id="wyslij" onclick="przeslij()">Prześlij</button></td>
 						</tr>
 					</table>
 				</form>
-				<p id="wynik">
+				<p id="wynik"></p>
 			</section>
-			<section id="dolny"></section>
+			<section id="prawy"></section>
 		</main>
 		<footer>
 			<p>Autor strony: <b>Chr1skyy</b></p>

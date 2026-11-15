@@ -1,6 +1,9 @@
+* {
+	font-family: Garamond;
+}
+
 body {
 	margin: 0;
-	font-family: Garamond;
 	font-size: 110%;
 	display: flex;
 	flex-direction: column;

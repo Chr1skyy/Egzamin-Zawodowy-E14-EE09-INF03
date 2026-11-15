@@ -20,6 +20,7 @@ header {
 }
 #prawy {
 	width: 25%;
+	text-align: right;
 }
 main {
 	background-color: MintCream;

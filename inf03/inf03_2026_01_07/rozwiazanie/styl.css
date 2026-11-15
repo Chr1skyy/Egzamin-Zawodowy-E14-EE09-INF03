@@ -1,7 +1,7 @@
 body {
     display: flex;
     flex-direction: column;
-    font-family: Georgia;;
+    font-family: Georgia;
     text-align: center;
     margin: 0;
 }
@@ -16,11 +16,11 @@ header {
     height: 100px;
 }
 
-header#left {
+#naglowekLewy {
     width: 20%;
 }
 
-header#right {
+#naglowekPrawy {
     width: 80%;
 }
 
