@@ -6,29 +6,29 @@
 	<link rel="stylesheet" href="styl_1.css" />
 </head>
 <body>
-	<div id="baner">
+	<header>
 		<h1>Portal dla wędkarzy</h1>
-	</div>
-	<div id="lewy">
+	</header>
+	<section id="lewy">
 		<h2>Ryby drapieżne naszych wód</h2>
 		<ul>
 		<?php
-		$con = mysqli_connect('localhost', 'root', '', 'wedkowanie');
-		$kw = "SELECT nazwa, wystepowanie FROM Ryby WHERE styl_zycia = 1;";
-		$res = mysqli_query($con, $kw);
-		while($tab = mysqli_fetch_row($res)) {
-			echo "<li>$tab[0], występowanie: $tab[1]</li>";
+		$polaczenie = mysqli_connect('localhost', 'root', '', 'wedkowanie');
+		$zapytanie = "SELECT nazwa, wystepowanie FROM ryby WHERE styl_zycia = 1;";
+		$wynik = mysqli_query($polaczenie, $zapytanie);
+		while ($wiersz = mysqli_fetch_array($wynik)) {
+			echo "<li>{$wiersz['nazwa']}, występowanie: {$wiersz['wystepowanie']}</li>";
 		}
-		mysqli_close($con);
+		mysqli_close($polaczenie);
 		?>
 		</ul>
-	</div>
-	<div id="prawy">
+	</section>
+	<section id="prawy">
 		<img src="ryba1.jpg" alt="Sum" /><br/>
 		<a href="kwerendy.txt">Pobierz kwerendy</a>
-	</div>
-	<div id="stopka">
+	</section>
+	<footer>
 		<p>Stronę wykonał: Chr1skyy</p>
-	</div>
+	</footer>
 </body>
 </html>

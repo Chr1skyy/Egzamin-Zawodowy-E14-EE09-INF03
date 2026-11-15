@@ -20,7 +20,7 @@ header section {
     letter-spacing: 15px;
 }
 
-#karty {
+main {
     display: flex;
 }
 
@@ -61,7 +61,7 @@ h5:hover {
     background-color: LightSeaGreen;
 }
 
-blockquote {
+#cytaty {
     text-align: center;
     padding: 30px 0;
     font-style: italic;

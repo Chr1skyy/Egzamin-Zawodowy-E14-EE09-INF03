@@ -1,6 +1,9 @@
+* {
+	font-family: Helvetica;
+}
+
 body {
 	margin: 0;
-	font-family: Helvetica;
 	display: flex;
 	flex-direction: column;
 }
@@ -19,7 +22,7 @@ aside {
 #kontener-prawy {
 	display: flex;
 	flex-direction: column;
-	width: 75%
+	width: 75%;
 }
 
 header {

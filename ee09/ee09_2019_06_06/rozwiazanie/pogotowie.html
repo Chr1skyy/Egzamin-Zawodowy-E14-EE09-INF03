@@ -6,16 +6,18 @@
 	<link rel="stylesheet" href="styl5.css" />
 </head>
 <body>
-	<div id="baner1">
-		<img src="obraz.jpg" alt="pogotowie" />
-	</div>
-	<div id="baner2">
-		<h1>Pogotowie Ratunkowe</h1>
-	</div>
-	<div id="baner3">
-		<p>Kontakt:<br/>022 222 11 333</p>
-	</div>
-	<div id="glowny">
+	<header>
+		<section id="baner1">
+			<img src="obraz.jpg" alt="pogotowie" />
+		</section>
+		<section id="baner2">
+			<h1>Pogotowie<br/>Ratunkowe</h1>
+		</section>
+		<section id="baner3">
+			<p>Kontakt:<br/>022 222 11 333</p>
+		</section>
+	</header>
+	<main>
 		<h2>Dodaj nowe zgłoszenie</h2>
 		<form action="zgloszenie.php" method="post">
 			<label>
@@ -28,24 +30,26 @@
 			</label>
 			<label>
 				Adres:<br/>
-				<textarea cols="100" name="adres"></textarea><br/>
+				<input type="text" size="100" name="adres" /><br/>
 			</label>
 			<button type="reset">WYCZYŚĆ</button>
 			<button type="submit">ZGŁOŚ</button>
 		</form>
-	</div>
-	<div id="stopka1">
-		<h4>Numery alarmowe</h4>
-		<ul>
-			<li>999</li>
-			<li>112</li>
-		</ul>
-	</div>
-	<div id="stopka2">
-		<a href="kwerendy.txt">Pobierz kwerendy</a>
-	</div>
-	<div id="stopka3">
-		<p>Autor<br/>Chr1skyy</p>
-	</div>
+	</main>
+	<footer>
+		<section id="stopka1">
+			<h4>Numery alarmowe</h4>
+			<ul>
+				<li>999</li>
+				<li>112</li>
+			</ul>
+		</section>
+		<section id="stopka2">
+			<a href="kwerendy.txt">Pobierz kwerendy</a>
+		</section>
+		<section id="stopka3">
+			<p>Autor<br/>Chr1skyy</p>
+		</section>
+	</footer>
 </body>
 </html>

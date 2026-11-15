@@ -1,3 +1,11 @@
+<?php
+if (isset($_COOKIE['ciastko'])) {
+	$komunikat = "<p>Witaj ponownie na naszej stronie</p>";
+} else {
+	setcookie('ciastko', 1, time() + 3600);
+	$komunikat = "<p>Witaj! Nasza strona używa ciasteczek</p>";
+}
+?>
 <!DOCTYPE html>
 <html lang="pl">
 
@@ -12,14 +20,7 @@
 		<h1>Biuro podróży: WESOŁA WYPRAWA</h1>
 	</header>
 	<section id="ciasteczko">
-		<?php
-		if (empty($_COOKIE['ciastko'])) {
-			echo "<p>Witaj! Nasza strona używa ciasteczek</p>";
-			setcookie('ciastko', 1, time() + 3600, 'localhost');
-		} else {
-			echo "<p>Witaj ponownie na naszej stronie</p>";
-		}
-		?>
+		<?php echo $komunikat; ?>
 	</section>
 	<main>
 		<section id="lewy">
@@ -52,7 +53,7 @@
 				</li>
 			</ul>
 			<h3>Pobierz dokumenty</h3>
-			<p><a href="regulamin.txt">Regulamin korzystania z biura podróży</a></p>
+			<p><a href="regulamin.txt">Regulamin korzystania z usług biura podróży</a></p>
 			<p><a href="http://galeria.pl/" target="_blank">Tu znajdziesz zdjęcia z naszych wycieczek</a></p>
 		</section>
 	</main>

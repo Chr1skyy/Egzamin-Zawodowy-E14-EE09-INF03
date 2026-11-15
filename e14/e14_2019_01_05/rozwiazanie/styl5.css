@@ -1,6 +1,9 @@
+* {
+	font-family: Verdana;
+}
+
 body {
 	margin: 0;
-	font-family: Verdana;
 	display: flex;
 	flex-direction: column;
 }

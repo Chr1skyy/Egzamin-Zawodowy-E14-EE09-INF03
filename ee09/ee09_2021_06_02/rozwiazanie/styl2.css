@@ -17,13 +17,13 @@ body {
 	height: 90px;
 	float: left;
 }
-#glowny {
+main {
 	background: #C8E6C9;
 	height: 600px;
 	overflow: scroll;
 	clear: both;
 }
-#stopka {
+footer {
 	background: #00600F;
 	color: white;
 }

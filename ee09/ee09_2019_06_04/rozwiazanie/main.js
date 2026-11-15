@@ -1,34 +1,29 @@
 function dodawanie() {
-	let a = parseInt(document.getElementById("a").value);
-	let b = parseInt(document.getElementById("b").value);
-	let wynik = document.getElementById("wynik");
-	wynik.innerHTML = "Wynik: " + (a + b);
+    let a = Number(document.getElementById("a").value);
+    let b = Number(document.getElementById("b").value);
+    document.getElementById("wynik").innerHTML = "Wynik: " + (a + b);
 }
 
 function odejmowanie() {
-	let a = parseInt(document.getElementById("a").value);
-	let b = parseInt(document.getElementById("b").value);
-	let wynik = document.getElementById("wynik");
-	wynik.innerHTML = "Wynik: " + (a - b);
+    let a = Number(document.getElementById("a").value);
+    let b = Number(document.getElementById("b").value);
+    document.getElementById("wynik").innerHTML = "Wynik: " + (a - b);
 }
 
 function mnozenie() {
-	let a = parseInt(document.getElementById("a").value);
-	let b = parseInt(document.getElementById("b").value);
-	let wynik = document.getElementById("wynik");
-	wynik.innerHTML = "Wynik: " + (a * b);
+    let a = Number(document.getElementById("a").value);
+    let b = Number(document.getElementById("b").value);
+    document.getElementById("wynik").innerHTML = "Wynik: " + a * b;
 }
 
 function dzielenie() {
-	let a = parseInt(document.getElementById("a").value);
-	let b = parseInt(document.getElementById("b").value);
-	let wynik = document.getElementById("wynik");
-	wynik.innerHTML = "Wynik: " + (a / b);
+    let a = Number(document.getElementById("a").value);
+    let b = Number(document.getElementById("b").value);
+    document.getElementById("wynik").innerHTML = "Wynik: " + a / b;
 }
 
 function potegowanie() {
-	let a = parseInt(document.getElementById("a").value);
-	let b = parseInt(document.getElementById("b").value);
-	let wynik = document.getElementById("wynik");
-	wynik.innerHTML = "Wynik: " + (a ** b);
+    let a = Number(document.getElementById("a").value);
+    let b = Number(document.getElementById("b").value);
+    document.getElementById("wynik").innerHTML = "Wynik: " + Math.pow(a, b);
 }

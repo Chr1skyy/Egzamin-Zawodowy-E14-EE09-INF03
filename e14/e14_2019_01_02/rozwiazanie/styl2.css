@@ -1,6 +1,9 @@
+* {
+  font-family: Georgia;
+}
+
 body {
   margin: 0;
-  font-family: Georgia;
   display: flex;
   flex-direction: column;
 }
@@ -57,17 +60,17 @@ th {
   border-collapse: collapse;
 }
 
-#r {
+#czerwony {
   background: red;
   height: 15px;
 }
 
-#g {
+#zielony {
   background: green;
-  height: 15px
+  height: 15px;
 }
 
-#b {
+#niebieski {
   background: blue;
   height: 15px;
 }

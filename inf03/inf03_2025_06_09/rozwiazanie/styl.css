@@ -55,7 +55,7 @@ aside img {
 
 section {
     height: 500px;
-    overflow: scroll;
+    overflow: auto;
 }
 
 h2 {

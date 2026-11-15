@@ -54,12 +54,6 @@ img[alt="miniatura"]:hover {
     border: 1px dotted black;
 }
 
-#zmiana {
-    width: 500px;
-    margin: 30px;
-    box-shadow: 15px 15px 10px DimGray;
-}
-
 table {
     border: 1px dashed black;
     width: 100%;

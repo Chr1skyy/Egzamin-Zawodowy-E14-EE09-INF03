@@ -32,7 +32,7 @@ main {
 }
 
 #prawy {
-    background-color: #A26475;
+    background-color: #A26470;
     width: 40%;
     height: 350px;
     overflow: auto;
@@ -45,11 +45,11 @@ img {
 
 table,
 p,
-dl {
+dt {
     margin: 10px;
 }
 
-dl {
+dt {
     padding-top: 20px;
 }
 

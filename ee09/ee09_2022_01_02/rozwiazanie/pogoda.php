@@ -6,16 +6,18 @@
 	<link rel="stylesheet" href="styl2.css" />
 </head>
 <body>
-	<div id="baner1">
-		<img src="logo.png" alt="meteo" />
-	</div>
-	<div id="baner2">
-		<h1>Prognoza dla Wrocławia</h1>
-	</div>
-	<div id="baner3">
-		<p>maj, 2019 r.</p>
-	</div>
-	<div id="glowny">
+	<header>
+		<section id="baner1">
+			<img src="logo.png" alt="meteo" />
+		</section>
+		<section id="baner2">
+			<h1>Prognoza dla Wrocławia</h1>
+		</section>
+		<section id="baner3">
+			<p>maj, 2019 r.</p>
+		</section>
+	</header>
+	<main>
 		<table>
 			<tr>
 				<th>DATA</th>
@@ -25,24 +27,24 @@
 				<th>CIŚNIENIE [hPa]</th>
 			</tr>
 			<?php
-			$con = mysqli_connect('localhost', 'root', '', 'prognoza');
-			$kw = "SELECT * FROM pogoda WHERE miasta_id = 1 ORDER BY data_prognozy ASC;";
-			$res = mysqli_query($con, $kw);
-			while($tab = mysqli_fetch_row($res)) {
-				echo "<tr><td>$tab[2]</td><td>$tab[3]</td><td>$tab[4]</td><td>$tab[5]</td><td>$tab[6]</td></tr>";
+			$polaczenie = mysqli_connect('localhost', 'root', '', 'prognoza');
+			$zapytanie = "SELECT * FROM pogoda WHERE miasta_id = 1 ORDER BY data_prognozy ASC;";
+			$wynik = mysqli_query($polaczenie, $zapytanie);
+			while ($wiersz = mysqli_fetch_array($wynik)) {
+				echo "<tr><td>{$wiersz['data_prognozy']}</td><td>{$wiersz['temperatura_noc']}</td><td>{$wiersz['temperatura_dzien']}</td><td>{$wiersz['opady']}</td><td>{$wiersz['cisnienie']}</td></tr>";
 			}
-			mysqli_close($con);
+			mysqli_close($polaczenie);
 			?>
 		</table>
-	</div>
-	<div id="lewy">
+	</main>
+	<section id="lewy">
 		<img src="obraz.jpg" alt="Polska, Wrocław" />
-	</div>
-	<div id="prawy">
+	</section>
+	<section id="prawy">
 		<a href="kwerendy.txt">Pobierz kwerendy</a>
-	</div>
-	<div id="stopka">
+	</section>
+	<footer>
 		<p>Stronę wykonał: Chr1skyy</p>
-	</div>
+	</footer>
 </body>
 </html>

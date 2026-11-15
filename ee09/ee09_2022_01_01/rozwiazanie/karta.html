@@ -6,14 +6,14 @@
 	<link rel="stylesheet" href="styl_1.css" />
 </head>
 <body>
-	<div id="baner">
+	<header>
 		<h2>Zgłoszenie na kartę wędkarską</h2>
-	</div>
-	<div id="glowny">
+	</header>
+	<main>
 		<h4>Formularz - karta wędkarska</h4>
 		<form action="zapisz.php" method="post">
 			<label>
-				imie:<br/>
+				imię:<br/>
 				<input type="text" name="imie" /><br/>
 			</label>
 			<label>
@@ -22,13 +22,13 @@
 			</label>
 			<label>
 				adres:<br/>
-				<textarea rows="1" cols="30" name="adres"></textarea><br/>
+				<input type="text" name="adres" size="30" /><br/>
 			</label>
 			<button type="reset">CZYŚĆ</button>
 			<button>ZAPISZ</button>
 		</form>
-	</div>
-	<div id="lewy">
+	</main>
+	<section id="lewy">
 		<h4>Typy łowisk</h4>
 		<ul>
 			<li>Zalewy</li>
@@ -36,13 +36,13 @@
 			<li>Jeziora</li>
 			<li>Rzeki</li>
 		</ul>
-	</div>
-	<div id="srodkowy">
+	</section>
+	<section id="srodkowy">
 		<img src="wedka.jpg" alt="karta wędkarska" />
-	</div>
-	<div id="prawy">
+	</section>
+	<section id="prawy">
 		<p>Stronę przygotował: Chr1skyy</p>
 		<a href="http://www.kartawedkarska.pl/">Karta wędkarska</a>
-	</div>
+	</section>
 </body>
 </html>

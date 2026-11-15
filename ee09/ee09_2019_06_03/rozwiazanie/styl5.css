@@ -18,12 +18,12 @@ body {
 	text-align: center;
 	float: left;
 }
-#glowny {
+main {
 	background: Wheat;
 	padding: 50px;
 	clear: both;
 }
-#stopka {
+footer {
 	background: RosyBrown;
 	color: white;
 	padding: 5px;

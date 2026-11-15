@@ -1,6 +1,9 @@
+* {
+	font-family: Garamond;
+}
+
 body {
 	margin: 0;
-	font-family: Garamond;
 	display: flex;
 	flex-direction: column;
 }
@@ -35,7 +38,7 @@ footer {
 }
 
 form {
-	padding: 60px;
+	padding-top: 60px;
 }
 
 p {

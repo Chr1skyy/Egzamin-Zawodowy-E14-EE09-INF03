@@ -61,6 +61,7 @@ button {
 }
 
 #aktywne_zdjecie:hover {
+    transform: scale(1.2);
     animation: powiekszenie 5s ease-in-out;
 }
 

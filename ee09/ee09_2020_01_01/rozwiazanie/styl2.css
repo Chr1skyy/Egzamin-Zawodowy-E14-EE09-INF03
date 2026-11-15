@@ -2,8 +2,8 @@ body {
 	margin: 0;
 	font-family: Garamond;
 }
-#baner,
-#stopka {
+header,
+footer {
 	background: #3CB371;
 	color: white;
 	padding: 10px;

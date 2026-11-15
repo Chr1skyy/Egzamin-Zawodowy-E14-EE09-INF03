@@ -25,20 +25,20 @@
                     <th>Wartość</th>
                 </tr>
                 <?php
-                $connect = mysqli_connect('localhost', 'root', '', 'konkurs');
-                $query = "SELECT nazwa, opis, cena FROM nagrody ORDER BY RAND() LIMIT 5;";
-                $result = mysqli_query($connect, $query);
-                $i = 1;
-                while ($row = mysqli_fetch_array($result)) {
+                $polaczenie = mysqli_connect('localhost', 'root', '', 'konkurs');
+                $zapytanie = "SELECT nazwa, opis, cena FROM nagrody ORDER BY RAND() LIMIT 5;";
+                $wynik = mysqli_query($polaczenie, $zapytanie);
+                $lp = 1;
+                while ($wiersz = mysqli_fetch_array($wynik)) {
                     echo "<tr>
-                            <td>$i</td>
-                            <td>{$row['nazwa']}</td>
-                            <td>{$row['opis']}</td>
-                            <td>{$row['cena']}</td>
-                        <tr/>";
-                    $i++;
+                            <td>$lp</td>
+                            <td>{$wiersz['nazwa']}</td>
+                            <td>{$wiersz['opis']}</td>
+                            <td>{$wiersz['cena']}</td>
+                        </tr>";
+                    $lp++;
                 }
-                mysqli_close($connect);
+                mysqli_close($polaczenie);
                 ?>
             </table>
         </section>
@@ -46,10 +46,10 @@
             <img src="puchar.png" alt="Puchar dla wolontariusza">
             <h4>Polecane linki</h4>
             <ul>
-                <li><a href="kw1.PNG">Kwerenda1</a></li>
-                <li><a href="kw2.PNG">Kwerenda2</a></li>
-                <li><a href="kw3.PNG">Kwerenda3</a></li>
-                <li><a href="kw4.PNG">Kwerenda4</a></li>
+                <li><a href="kw1.png">Kwerenda1</a></li>
+                <li><a href="kw2.png">Kwerenda2</a></li>
+                <li><a href="kw3.png">Kwerenda3</a></li>
+                <li><a href="kw4.png">Kwerenda4</a></li>
             </ul>
         </section>
     </main>

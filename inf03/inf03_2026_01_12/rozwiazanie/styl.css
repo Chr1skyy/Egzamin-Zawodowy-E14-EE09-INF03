@@ -56,12 +56,12 @@ label {
 
 .miniatury {
     width: 150px;
+    transition: width 1s;
 }
 
 .miniatury:hover {
     background-color: Bisque;
     width: 200px;
-    transition: 1s;
 }
 
 footer p {

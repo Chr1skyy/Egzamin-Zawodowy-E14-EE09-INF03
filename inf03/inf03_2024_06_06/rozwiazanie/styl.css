@@ -19,6 +19,9 @@ main {
     background-image: url('tulipany.jpg');
     background-size: cover;
     height: 500px;
+}
+
+form {
     display: flex;
 }
 
@@ -53,10 +56,7 @@ a {
     color: white;
 }
 
-input[type="text"],
-input[type="email"],
-input[type="tel"],
-input[type="password"] {
+input {
     width: 80%;
     height: 30px;
     margin: 10px;

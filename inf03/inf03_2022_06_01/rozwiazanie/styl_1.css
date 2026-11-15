@@ -46,10 +46,10 @@ table {
 	margin: auto;
 	width: 80%;
 }
-table,
+td,
 th {
 	padding: 4px;
 }
 tr:hover {
-	background-color: $4FB3BF;
+	background-color: #4FB3BF;
 }

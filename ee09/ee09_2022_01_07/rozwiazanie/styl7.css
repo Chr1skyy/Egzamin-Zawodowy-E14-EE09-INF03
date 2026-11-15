@@ -2,15 +2,15 @@ body {
 	margin: 0;
 	font-family: Helvetica;
 }
-#baner,
-#stopka {
+header,
+footer {
 	background: rgb(70, 130, 180);
 	color: white;
 	height: 30px;
 	text-align: center;
 	clear: both;
 }
-#glowny {
+main {
 	background: rgb(176, 196, 222);
 	padding: 50px;
 	text-align: center;
@@ -29,7 +29,7 @@ body {
 	width: 20%;
 	float: left;
 }
-#glowny img {
+main img {
 	padding: 3px;
 	border: 1px dashed blue;
 	border-radius: 10px;

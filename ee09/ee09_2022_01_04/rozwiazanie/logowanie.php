@@ -6,13 +6,13 @@
 	<link rel="stylesheet" href="styl4.css" />
 </head>
 <body>
-	<div id="baner">
+	<header>
 		<h1>Forum wielbicieli psów</h1>
-	</div>
-	<div id="lewy">
+	</header>
+	<section id="lewy">
 		<img src="obraz.jpg" alt="foksterier" />
-	</div>
-	<div id="prawy1">
+	</section>
+	<section id="prawy1">
 		<h2>Zapisz się</h2>
 		<form action="logowanie.php" method="post">
 			<label>
@@ -30,46 +30,46 @@
 			<button>Zapisz</button>
 		</form>
 		<?php
-		$con = mysqli_connect('localhost', 'root', '', 'psy');
+		$polaczenie = mysqli_connect('localhost', 'root', '', 'psy');
 		
-		if(isset($_POST['login']) && isset($_POST['haslo']) && isset($_POST['powhaslo'])) {
+		if (isset($_POST['login'])) {
 			$login = $_POST['login'];
 			$haslo = $_POST['haslo'];
-			$powhaslo = $_POST['powhaslo'];
+			$powtorzoneHaslo = $_POST['powhaslo'];
 			
-			$blad = FALSE;
+			$blad = false;
 			
-			if($login == '' || $haslo == '' || $powhaslo == '') {
+			if ($login == '' || $haslo == '' || $powtorzoneHaslo == '') {
 				echo "<p>wypełnij wszystkie pola</p>";
-				$blad = TRUE;
+				$blad = true;
 			}
 			
-			$kw = "SELECT login FROM uzytkownicy;";
-			$res = mysqli_query($con, $kw);
-			while($tab = mysqli_fetch_row($res)) {
-				if($login == $tab[0]) {
+			$zapytanie3 = "SELECT login FROM uzytkownicy;";
+			$wynik3 = mysqli_query($polaczenie, $zapytanie3);
+			while ($wiersz = mysqli_fetch_array($wynik3)) {
+				if ($login == $wiersz['login']) {
 					echo "<p>login występuje w bazie danych, konto nie zostało dodane</p>";
-					$blad = TRUE;
+					$blad = true;
 					break;
 				}
-			} 
-			
-			if($haslo != $powhaslo) {
-				echo "<p>hasła nie są takie same, konto nie zostało dodane</p>";
-				$blad = TRUE;
 			}
 			
-			if($blad == FALSE) {
-				$szyfr = sha1($haslo);
-				$kw = "INSERT INTO uzytkownicy VALUES (NULL, '$login', '$szyfr');";
-				mysqli_query($con, $kw);
+			if ($haslo != $powtorzoneHaslo) {
+				echo "<p>hasła nie są takie same, konto nie zostało dodane</p>";
+				$blad = true;
+			}
+			
+			if ($blad == false) {
+				$zaszyfrowaneHaslo = sha1($haslo);
+				$zapytanie2 = "INSERT INTO uzytkownicy VALUES (NULL, '$login', '$zaszyfrowaneHaslo');";
+				mysqli_query($polaczenie, $zapytanie2);
 				echo "<p>Konto zostało dodane</p>";
 			}
 		}
-		mysqli_close($con);
+		mysqli_close($polaczenie);
 		?>
-	</div>
-	<div id="prawy2">
+	</section>
+	<section id="prawy2">
 		<h2>Zapraszamy wszystkich</h2>
 		<ol>
 			<li>właścicieli psów</li>
@@ -78,9 +78,9 @@
 			<li>tych, co lubią psy</li>
 		</ol>
 		<a href="regulamin.html">Przeczytaj regulamin forum</a>
-	</div>
-	<div id="stopka">
+	</section>
+	<footer>
 		Stronę wykonał: Chr1skyy
-	</div>
+	</footer>
 </body>
 </html>

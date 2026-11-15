@@ -12,30 +12,32 @@
         <h1>Formularz rejestracyjny konferencji <em>Nasze Kwiaty</em></h1>
     </header>
     <main>
-        <section id="blok1" class="blok">
-            <h2>Dane osobowe</h2>
-            <input type="text" placeholder="Wpisz imię..." id="imie" required>
-            <input type="text" placeholder="Wpisz nazwisko..." id="nazwisko" required>
-            <button onclick="przejdzDoBloku(2)">Następna karta</button>
-        </section>
-        <section id="blok2" class="blok ukryty">
-            <h2>Dane kontaktowe</h2>
-            <input type="email" placeholder="Twój e-mail...">
-            <input type="tel" placeholder="Twój numer telefonu...">
-            <button onclick="przejdzDoBloku(3)">Następna karta</button>
-        </section>
-        <section id="blok3" class="blok ukryty">
-            <h2>Hasło do logowania</h2>
-            <input type="password" placeholder="Podaj hasło" id="haslo1">
-            <input type="password" placeholder="Powtórz hasło" id="haslo2">
-            <button onclick="zatwierdz()">Zatwierdź</button>
-        </section>
+        <form>
+            <section id="blok1" class="blok">
+                <h2>Dane osobowe</h2>
+                <input type="text" placeholder="Wpisz imię..." id="imie" required>
+                <input type="text" placeholder="Wpisz nazwisko..." id="nazwisko" required>
+                <button type="button" onclick="pokazBlok2()">Następna karta</button>
+            </section>
+            <section id="blok2" class="blok ukryty">
+                <h2>Dane kontaktowe</h2>
+                <input type="email" placeholder="Twój e-mail...">
+                <input type="tel" placeholder="Twój numer telefonu...">
+                <button type="button" onclick="pokazBlok3()">Następna karta</button>
+            </section>
+            <section id="blok3" class="blok ukryty">
+                <h2>Hasło do logowania</h2>
+                <input type="password" placeholder="Podaj hasło" id="haslo1">
+                <input type="password" placeholder="Powtórz hasło" id="haslo2">
+                <button type="button" onclick="zatwierdz()">Zatwierdź</button>
+            </section>
+        </form>
     </main>
     <footer>
         <section>
             <video controls>
                 <source src="motyl.mp4" type="video/mp4">
-                Przeglądarka nie obsługuje tego formatu.
+                Przeglądarka nie obsługuje tego formatu
             </video>
         </section>
         <section>

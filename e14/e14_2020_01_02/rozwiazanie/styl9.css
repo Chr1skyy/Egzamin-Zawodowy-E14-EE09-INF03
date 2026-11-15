@@ -35,7 +35,7 @@ main section {
 	height: 400px;
 }
 
-#kontener section:nth-child(2) a {
+#zamowienie {
 	background: url("img/cukierki1.png");
 	padding-right: 70px;
 	padding-bottom: 120px;
@@ -47,7 +47,7 @@ table,
 td {
 	border: 2px solid blue;
 	margin: 20px;
-	padding: 10px
+	padding: 10px;
 }
 
 h2 {

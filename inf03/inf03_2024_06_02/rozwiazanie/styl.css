@@ -44,7 +44,7 @@ img {
     border: 1px solid Tomato;
     margin: 15px;
     height: 470px;
-    overflow-y: scroll;
+    overflow: scroll;
 }
 
 .message {
